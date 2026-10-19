@@ -165,13 +165,6 @@
       "end": "2019-02",
       "url": "https://github.com/cingh-jasdeep/Gurudwara-Time",
       "description": "- Devised an app to automatically silence a phone inside a Sikh place of worship, based on device location and geofencing places of interest refreshed daily\n- Utilized Technologies: Android SDK (Background location and Geofencing), Google Places API to fetch locations of nearby places of interest and to create geofences, SQLite for local storage"
-    },
-    {
-      "title": "EmCodeSyn",
-      "start": "2011-03",
-      "end": "2011-12",
-      "url": "https://vtechworks.lib.vt.edu/items/da87382b-becc-43cb-9915-d9f4c704f4bf",
-      "description": "Software Synthesis Tool"
     }
   ],
   "certifications": [
