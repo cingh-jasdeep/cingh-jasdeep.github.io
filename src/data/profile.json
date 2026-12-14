@@ -215,7 +215,15 @@
       "start": "2019-01",
       "end": "2019-02",
       "url": "https://github.com/cingh-jasdeep/Gurudwara-Time",
-      "description": "- Devised an app to automatically silence a phone inside a Sikh place of worship, based on device location and geofencing places of interest refreshed daily\n- Utilized Technologies: Android SDK (Background location and Geofencing), Google Places API to fetch locations of nearby places of interest and to create geofences, SQLite for local storage"
+      "description": "- Devised an app to automatically silence a phone inside a Sikh place of worship, based on device location and geofencing places of interest refreshed daily\n- Utilized Technologies: Android SDK (Background location and Geofencing), Google Places API to fetch locations of nearby places of interest and to create geofences, SQLite for local storage",
+      "images": [
+        "projects/gurudwara-time-1.png",
+        "projects/gurudwara-time-2.png",
+        "projects/gurudwara-time-3.png",
+        "projects/gurudwara-time-4.png",
+        "projects/gurudwara-time-5.png",
+        "projects/gurudwara-time-6.png"
+      ]
     }
   ],
   "certifications": [
