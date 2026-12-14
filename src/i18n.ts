@@ -20,6 +20,7 @@ const en = {
   switchLang: 'ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ',
   langLabel: 'ਪੰ',
   home: 'Home',
+  backToTop: 'Back to top',
   yr: (n: number) => `${n} ${n === 1 ? 'yr' : 'yrs'}`,
   mo: (n: number) => `${n} ${n === 1 ? 'mo' : 'mos'}`,
 }
@@ -44,6 +45,7 @@ const pa: typeof en = {
   switchLang: 'Read in English',
   langLabel: 'EN',
   home: 'ਮੁੱਖ ਪੰਨਾ',
+  backToTop: 'ਉੱਪਰ ਜਾਓ',
   yr: (n: number) => `${n} ਸਾਲ`,
   mo: (n: number) => `${n} ${n === 1 ? 'ਮਹੀਨਾ' : 'ਮਹੀਨੇ'}`,
 }

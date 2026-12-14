@@ -91,14 +91,72 @@ a:hover {
   padding: 0 16px 56px;
 }
 
-/* Top bar */
+/* Top bar. On wider screens it stays at the top of the window while the page
+   scrolls; on phones it scrolls away and the back-to-top button takes over. */
 .topbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 20px 0;
+  /* Bleed over the page's side padding so content never shows beside the bar. */
+  margin: 0 -16px;
+  padding: 20px 16px;
+  background: var(--bg);
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.25s, border-color 0.2s, box-shadow 0.2s;
+}
+
+@media (min-width: 561px) {
+  html {
+    scroll-padding-top: calc(var(--topbar-h, 84px) + 16px);
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .topbar.is-stuck {
+    border-bottom-color: var(--line);
+    box-shadow: 0 6px 16px -12px rgba(0, 0, 0, 0.25);
+  }
+}
+
+/* Back-to-top button: phones only, once the reader is a screen or more down. */
+.to-top {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .page {
+    padding-bottom: 88px;
+  }
+  .to-top {
+    position: fixed;
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 40;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--fg);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+  }
+  .to-top.is-shown {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
 }
 
 .monogram {
@@ -632,6 +690,9 @@ footer {
     transform: none;
   }
   .topbar {
+    display: none;
+  }
+  .to-top {
     display: none;
   }
 }
