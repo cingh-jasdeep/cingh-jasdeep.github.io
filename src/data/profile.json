@@ -121,7 +121,7 @@
       "start": "2026-09",
       "end": "2026-12",
       "images": [
-        "projects/musafir-cover.jpg",
+        "projects/musafir-cover.jpg?v=2",
         "projects/musafir-1.png",
         "projects/musafir-2.svg"
       ]
@@ -133,7 +133,7 @@
       "start": "2026-09",
       "end": "2026-12",
       "images": [
-        "projects/ecocollect-cover.jpg",
+        "projects/ecocollect-cover.jpg?v=2",
         "projects/ecocollect-1.jpg",
         "projects/ecocollect-2.jpg",
         "projects/ecocollect-3.jpg",
@@ -147,7 +147,7 @@
       "url": "https://gurbaniaudioplayer.opensikhapps.com/",
       "start": "2026-08",
       "images": [
-        "projects/gurbani-audio-player-cover.jpg",
+        "projects/gurbani-audio-player-cover.jpg?v=2",
         "projects/gurbani-audio-player-1.jpg",
         "projects/gurbani-audio-player-2.jpg",
         "projects/gurbani-audio-player-3.jpg"
@@ -159,7 +159,7 @@
       "url": "https://docs.google.com/presentation/d/1HIC2x_BUr4GNVKvCCyxqq8_XKxhFEBOKlxKODVoXLDc/edit",
       "description": "- Constructed and deployed a web app across 8 production lines to record internal part serial numbers and quality stages for each unit, and also across 4 dispatch locations to record unit serial numbers and other dispatch details\n- Built dashboards in web app to display real-time production and dispatch information to 3 plant heads and 3 members in top management team\n- Devised a mechanism to send dispatch information at completion, and daily summary to specified recipients",
       "images": [
-        "projects/parts-scanner-cover.jpg",
+        "projects/parts-scanner-cover.jpg?v=2",
         "projects/parts-scanner-1.png",
         "projects/parts-scanner-2.png",
         "projects/parts-scanner-3.png",
@@ -175,7 +175,7 @@
       "url": "https://docs.google.com/document/d/1WSsusfJNSkGwBmMu9ZnpTkyj8YqwRxpRz0I16lb-cGk/edit",
       "description": "- Built an offline digital signage player for low-end Android screens, deployed in thousands of units, and wrote its user guide\n- Media can be loaded by USB flash drive or by a Flutter remote-control app that talks to the player over gRPC\n- Utilized Technologies: Android SDK for main app, open-source USB library to retrieve signage media, gRPC for low-latency communication between main and remote app, Flutter for remote app",
       "images": [
-        "projects/offline-signage-cover.jpg",
+        "projects/offline-signage-cover.jpg?v=2",
         "projects/offline-signage-1.png",
         "projects/offline-signage-2.png",
         "projects/offline-signage-3.png"
@@ -188,7 +188,7 @@
       "url": "https://digisign.tech/",
       "description": "- Built a responsive, Jamstack website showcasing over 10 types of digital signage hardware, signage software and professionally designed multi-page signage templates\n- Utilized Technologies: Gatsby for static site generation, React for front-end, Google Sheets API for simple management of signage templates",
       "images": [
-        "projects/digisign-website-cover.jpg",
+        "projects/digisign-website-cover.jpg?v=2",
         "projects/digisign-website-1.jpg",
         "projects/digisign-website-2.jpg"
       ]
@@ -200,7 +200,7 @@
       "url": "https://wahegurulive.com/",
       "description": "- Constructed website and mobile app for a Sikh place of worship with custom design, featuring events and notifications for daily sermons\n- Utilized Technologies: Nuxtjs for front-end, TinaCMS for updating events, media library and daily sermons in a user-friendly admin panel, OneSignal for push notifications, Flutter for cross-platform mobile app and GitHub Actions for CI",
       "images": [
-        "projects/wahegurulive-cover.jpg",
+        "projects/wahegurulive-cover.jpg?v=2",
         "projects/wahegurulive-desktop.jpg",
         "projects/wahegurulive-1.jpg",
         "projects/wahegurulive-2.jpg",
@@ -215,7 +215,7 @@
       "url": "https://drillmaps.com/orbis",
       "description": "- Owned the Android side of a startup's Geographic Information System (GIS) data collection apps in a team of 4\n- Built background uploads so field data was kept even with poor connectivity, and added Bluetooth GPS tracker support for higher location accuracy\n- Utilized Technologies: Android SDK (Background Tasks for uploading data asynchronously, Location services for tagging data, Bluetooth for communication with external GPS tracker, WearOS for development of remote control)",
       "images": [
-        "projects/orbismaps-cover.jpg",
+        "projects/orbismaps-cover.jpg?v=2",
         "projects/orbismaps-1.jpg"
       ]
     },
@@ -226,7 +226,7 @@
       "url": "https://github.com/cingh-jasdeep/Gurudwara-Time",
       "description": "- Devised an app to automatically silence a phone inside a Sikh place of worship, based on device location and geofencing places of interest refreshed daily\n- Utilized Technologies: Android SDK (Background location and Geofencing), Google Places API to fetch locations of nearby places of interest and to create geofences, SQLite for local storage",
       "images": [
-        "projects/gurudwara-time-cover.jpg",
+        "projects/gurudwara-time-cover.jpg?v=2",
         "projects/gurudwara-time-1.png",
         "projects/gurudwara-time-2.png",
         "projects/gurudwara-time-3.png",
