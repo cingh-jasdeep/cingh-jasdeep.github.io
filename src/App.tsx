@@ -2,6 +2,12 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import siteJson from './data/site.json'
 import { formatDate, formatDuration, formatRange, strings, type Lang } from './i18n'
 import { getProfile } from './profile'
+import skillGroups from './data/skill-groups.json'
+import Lightbox from 'yet-another-react-lightbox'
+import Counter from 'yet-another-react-lightbox/plugins/counter'
+import Zoom from 'yet-another-react-lightbox/plugins/zoom'
+import 'yet-another-react-lightbox/styles.css'
+import 'yet-another-react-lightbox/plugins/counter.css'
 import type { Position, SiteConfig } from './types'
 
 const site = siteJson as SiteConfig
@@ -196,32 +202,25 @@ export default function App() {
         {p.projects.length > 0 && (
           <Section id="projects" title={t.projects}>
             <div className="card-grid">
-              {p.projects.map((x, i) => {
-                const body = (
-                  <>
-                    {x.images && x.images.length > 0 && (
-                      <span className="card-media">
-                        {x.images.map((src) => (
-                          <img key={src} src={src} alt="" loading="lazy" />
-                        ))}
-                      </span>
-                    )}
+              {p.projects.map((x, i) => (
+                <div key={i} className="card">
+                  {x.images && x.images.length > 0 && <ProjectMedia images={x.images} title={x.title} />}
+                  {x.url ? (
+                    <a className="card-title" href={x.url} target="_blank" rel="noreferrer">
+                      {x.title}
+                    </a>
+                  ) : (
                     <span className="card-title">{x.title}</span>
-                    {formatRange(x.start, x.end, lang) && <span className="date">{formatRange(x.start, x.end, lang)}</span>}
-                    {x.description && <span className="card-body">{x.description}</span>}
-                    {x.url && <span className="card-link">{t.view} ↗</span>}
-                  </>
-                )
-                return x.url ? (
-                  <a key={i} className="card" href={x.url} target="_blank" rel="noreferrer">
-                    {body}
-                  </a>
-                ) : (
-                  <div key={i} className="card">
-                    {body}
-                  </div>
-                )
-              })}
+                  )}
+                  {formatRange(x.start, x.end, lang) && <span className="date">{formatRange(x.start, x.end, lang)}</span>}
+                  {x.description && <span className="card-body">{x.description}</span>}
+                  {x.url && (
+                    <a className="card-link" href={x.url} target="_blank" rel="noreferrer">
+                      {t.view} ↗
+                    </a>
+                  )}
+                </div>
+              ))}
             </div>
           </Section>
         )}
@@ -302,11 +301,18 @@ export default function App() {
 
         {p.skills.length > 0 && (
           <Section id="skills" title={t.skills}>
-            <ul className="tags">
-              {p.skills.map((s) => (
-                <li key={s}>{s}</li>
+            <div className="skill-groups">
+              {skillGroups.map((g) => (
+                <div className="skill-group" key={g.group}>
+                  <h3>{g.group}</h3>
+                  <ul className="tags">
+                    {g.items.map((s) => (
+                      <li key={s}>{s}</li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </Section>
         )}
 
@@ -330,6 +336,44 @@ export default function App() {
 }
 
 /** Fades the section in the first time it scrolls into view (skipped for reduced motion via CSS). */
+const MAX_THUMBS = 5
+
+function ProjectMedia({ images, title }: { images: string[]; title: string }) {
+  const [index, setIndex] = useState(-1)
+  const [cover, ...rest] = images
+  const shown = rest.slice(0, MAX_THUMBS)
+  const extra = rest.length - shown.length
+  return (
+    <div className="card-media">
+      <button type="button" className="card-cover" onClick={() => setIndex(0)} aria-label={`${title}: open photos`}>
+        <img src={cover} alt="" loading="lazy" />
+        {images.length > 1 && <span className="photo-count">{images.length} photos</span>}
+      </button>
+      {shown.length > 0 && (
+        <div className="card-thumbs">
+          {shown.map((src, k) => {
+            const more = extra > 0 && k === shown.length - 1
+            return (
+              <button key={src} type="button" className="card-thumb" onClick={() => setIndex(k + 1)} aria-label={`${title}: photo ${k + 2}`}>
+                <img src={src} alt="" loading="lazy" />
+                {more && <span className="thumb-more">+{extra + 1}</span>}
+              </button>
+            )
+          })}
+        </div>
+      )}
+      <Lightbox
+        open={index >= 0}
+        index={index}
+        close={() => setIndex(-1)}
+        slides={images.map((src) => ({ src }))}
+        plugins={[Counter, Zoom]}
+        controller={{ closeOnBackdropClick: true }}
+      />
+    </div>
+  )
+}
+
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   const ref = useRef<HTMLElement>(null)
   const [visible, setVisible] = useState(false)
