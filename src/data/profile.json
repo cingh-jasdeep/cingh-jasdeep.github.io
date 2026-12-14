@@ -181,7 +181,11 @@
       "start": "2022-11",
       "end": "2025-02",
       "url": "https://digisign.tech/",
-      "description": "- Built a responsive, Jamstack website showcasing over 10 types of digital signage hardware, signage software and professionally designed multi-page signage templates\n- Utilized Technologies: Gatsby for static site generation, React for front-end, Google Sheets API for simple management of signage templates"
+      "description": "- Built a responsive, Jamstack website showcasing over 10 types of digital signage hardware, signage software and professionally designed multi-page signage templates\n- Utilized Technologies: Gatsby for static site generation, React for front-end, Google Sheets API for simple management of signage templates",
+      "images": [
+        "projects/digisign-website-1.jpg",
+        "projects/digisign-website-2.jpg"
+      ]
     },
     {
       "title": "Gurudwara Sahib Website & Mobile App",
