@@ -1,7 +1,6 @@
 # cingh-jasdeep.github.io
 
 Minimal personal portfolio: React 19 + Vite + React Compiler, English/ਪੰਜਾਬੀ, light/dark.
-All content comes from my LinkedIn profile. **LinkedIn is the single source of truth.**
 
 ## Updating the content (after editing LinkedIn)
 
