@@ -173,7 +173,7 @@
       "start": "2022-09",
       "end": "2025-12",
       "url": "https://docs.google.com/document/d/1WSsusfJNSkGwBmMu9ZnpTkyj8YqwRxpRz0I16lb-cGk/edit",
-      "description": "- Created digital signage app for low-end Android screens, where media can be loaded using USB Flash drive or Flutter-based remote-control app",
+      "description": "- Built an offline digital signage player for low-end Android screens, deployed in thousands of units, and wrote its user guide\n- Media can be loaded by USB flash drive or by a Flutter remote-control app that talks to the player over gRPC\n- Utilized Technologies: Android SDK, Flutter, gRPC",
       "images": [
         "projects/offline-signage-cover.jpg",
         "projects/offline-signage-1.png",
@@ -213,7 +213,7 @@
       "start": "2019-12",
       "end": "2020-03",
       "url": "https://drillmaps.com/orbis",
-      "description": "- Designed an Android-based Geographic Information System GIS data collection app at a startup",
+      "description": "- Owned the Android side of a startup's Geographic Information System (GIS) data collection apps in a team of 4\n- Built background uploads so field data was kept even with poor connectivity, and added Bluetooth GPS tracker support for higher location accuracy",
       "images": [
         "projects/orbismaps-cover.jpg",
         "projects/orbismaps-1.jpg"
