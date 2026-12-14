@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1230" viewBox="0 0 1200 1230" style="background:#FFFFFF" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Figure B-1 · Musafir system use cases</title>
+<rect x="0" y="0" width="1200" height="1230" fill="#FFFFFF"/>
+<rect x="225" y="140" width="705" height="1060" rx="3" fill="none" stroke="#181818" stroke-width="1.2"/>
+<text x="237" y="162" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#000">Musafir Flight Reservation System</text>
+<polyline points="95,629 95,54 566,54" fill="none" stroke="#181818" stroke-width="1.1"/>
+<polygon points="578,54 564,46 564,62" fill="#FFFFFF" stroke="#181818" stroke-width="1.1"/>
+<polyline points="1020,509 1020,54 634,54" fill="none" stroke="#181818" stroke-width="1.1"/>
+<polyline points="1115,1064 1115,54 1020,54" fill="none" stroke="#181818" stroke-width="1.1"/>
+<polygon points="622,54 636,46 636,62" fill="#FFFFFF" stroke="#181818" stroke-width="1.1"/>
+<line x1="600" y1="128" x2="600" y2="171" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L348.8,280.9" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L412.4,363.4" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L444.7,530.2" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L525.2,595.0 A5.5,5.5 0 0 1 536.0,593.0 L640.0,573.8" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L525.6,716.5" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L546.2,785.5" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L559.9,857.9" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L569.0,932.0" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M119.0,670.0 L395.2,1016.4" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L828.6,318.8" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L762.6,393.5" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L761.6,466.6" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L822.4,556.2" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L638.2,708.1" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L628.3,782.1" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L622.4,856.6" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M996.0,550.0 L618.5,931.3" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M1091.0,1105.0 L849.6,1038.6" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M1091.0,1105.0 L869.6,1093.6" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M1091.0,1105.0 L861.1,1144.5" fill="none" stroke="#34506B" stroke-width="1"/>
+<path d="M415.1,245.5 L563.6,200.9" fill="none" stroke="#34506B" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polyline points="555.5,208.4 563.6,200.9 552.7,199.1" fill="none" stroke="#34506B" stroke-width="1.2"/>
+<rect x="275.0" y="193.0" width="196.0" height="33" fill="#FFFFFF" opacity="0.92"/>
+<text x="468.0" y="205.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">&#171;extend&#187;</text>
+<text x="468.0" y="220.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">[customer, day one, not yet seen]</text>
+<path d="M461.1,411.1 L438.9,363.8" fill="none" stroke="#34506B" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polyline points="447.4,370.7 438.9,363.8 438.7,374.8" fill="none" stroke="#34506B" stroke-width="1.2"/>
+<rect x="459.0" y="374.0" width="154.8" height="33" fill="#FFFFFF" opacity="0.92"/>
+<text x="462.0" y="386.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">&#171;extend&#187;</text>
+<text x="462.0" y="401.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">[customer selects a flight]</text>
+<path d="M477.8,496.0 L472.2,449.0" fill="none" stroke="#34506B" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polyline points="478.2,458.2 472.2,449.0 468.6,459.4" fill="none" stroke="#34506B" stroke-width="1.2"/>
+<rect x="481.0" y="459.0" width="163.5" height="33" fill="#FFFFFF" opacity="0.92"/>
+<text x="484.0" y="471.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">&#171;extend&#187;</text>
+<text x="484.0" y="486.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">[customer chooses to book]</text>
+<path d="M530.4,524.7 L641.4,545.9" fill="none" stroke="#34506B" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polyline points="630.8,548.8 641.4,545.9 632.6,539.3" fill="none" stroke="#34506B" stroke-width="1.2"/>
+<rect x="534.8" y="506.0" width="130.4" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="600.0" y="518.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">&#171;include&#187;</text>
+<path d="M491.9,533.6 L548.0,621.3" fill="none" stroke="#34506B" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polyline points="538.6,615.5 548.0,621.3 546.7,610.3" fill="none" stroke="#34506B" stroke-width="1.2"/>
+<rect x="523.0" y="549.0" width="130.4" height="18" fill="#FFFFFF" opacity="0.92"/>
+<text x="526.0" y="561.0" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">&#171;include&#187;</text>
+<path d="M568.9,658.9 L591.1,706.1" fill="none" stroke="#34506B" stroke-width="1.1" stroke-dasharray="6,4"/>
+<polyline points="582.5,699.2 591.1,706.1 591.3,695.1" fill="none" stroke="#34506B" stroke-width="1.2"/>
+<rect x="444.4" y="668.0" width="126.6" height="33" fill="#FFFFFF" opacity="0.92"/>
+<text x="568.0" y="680.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">&#171;extend&#187;</text>
+<text x="568.0" y="695.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#000">[seats added]</text>
+<g class="usecase" id="uc_login"><ellipse cx="600" cy="190" rx="44.5" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="600" y="195" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Log in</text></g>
+<g class="usecase" id="uc_promo"><ellipse cx="360" cy="262" rx="111.4" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="360" y="267" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Receive monthly promotion</text></g>
+<g class="usecase" id="uc_search"><ellipse cx="430" cy="345" rx="68.3" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="430" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Search flights</text></g>
+<g class="usecase" id="uc_details"><ellipse cx="470" cy="430" rx="82.7" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="470" y="435" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">View flight details</text></g>
+<g class="usecase" id="uc_book"><ellipse cx="480" cy="515" rx="58.5" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="480" y="520" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Book flight</text></g>
+<g class="usecase" id="uc_confirm"><ellipse cx="715" cy="560" rx="109.6" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="715" y="565" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">View booking confirmation</text></g>
+<g class="usecase" id="uc_pay"><ellipse cx="560" cy="640" rx="70.9" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="560" y="645" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Make payment</text></g>
+<g class="usecase" id="uc_modify"><ellipse cx="600" cy="725" rx="83.1" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="600" y="730" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Modify reservation</text></g>
+<g class="usecase" id="uc_cancel"><ellipse cx="600" cy="800" rx="83.7" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="600" y="805" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Cancel reservation</text></g>
+<g class="usecase" id="uc_history"><ellipse cx="600" cy="875" rx="91.8" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="600" y="880" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">View booking history</text></g>
+<g class="usecase" id="uc_create"><ellipse cx="600" cy="950" rx="98.1" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="600" y="955" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Create customer profile</text></g>
+<g class="usecase" id="uc_ownprof"><ellipse cx="410" cy="1035" rx="74.6" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="410" y="1040" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Edit own profile</text></g>
+<g class="usecase" id="uc_sched"><ellipse cx="815" cy="300" rx="90.0" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="815" y="305" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">View flight schedule</text></g>
+<g class="usecase" id="uc_custprof"><ellipse cx="735" cy="375" rx="125.7" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="735" y="380" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">View and edit customer profiles</text></g>
+<g class="usecase" id="uc_payrec"><ellipse cx="715" cy="450" rx="95.6" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="715" y="455" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">View payment records</text></g>
+<g class="usecase" id="uc_mflights"><ellipse cx="800" cy="1025" rx="71.2" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="800" y="1030" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Manage flights</text></g>
+<g class="usecase" id="uc_mroutes"><ellipse cx="800" cy="1090" rx="70.9" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="800" y="1095" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Manage routes</text></g>
+<g class="usecase" id="uc_maircraft"><ellipse cx="800" cy="1155" rx="73.3" ry="19" fill="#EEF4FA" stroke="#181818" stroke-width="0.8"/><text x="800" y="1160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Manage aircraft</text></g>
+<polygon points="245,1100 535,1100 545,1110 545,1178 245,1178" fill="#FEFFDD" stroke="#181818" stroke-width="0.8"/>
+<polyline points="535,1100 535,1110 545,1110" fill="none" stroke="#181818" stroke-width="0.8"/>
+<text x="253" y="1118" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000">Modify reservation and Cancel reservation:</text>
+<text x="253" y="1134" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000">removing seats from, or cancelling, a confirmed</text>
+<text x="253" y="1150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000">booking records a simulated refund for the</text>
+<text x="253" y="1166" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#000">affected amount.</text>
+<g class="actor" id="actor_user">
+<circle cx="600" cy="32" r="11" fill="#F3F3F3" stroke="#181818" stroke-width="1.2"/>
+<line x1="600" y1="43" x2="600" y2="74" stroke="#181818" stroke-width="1.2"/>
+<line x1="580" y1="54" x2="620" y2="54" stroke="#181818" stroke-width="1.2"/>
+<line x1="600" y1="74" x2="584" y2="98" stroke="#181818" stroke-width="1.2"/>
+<line x1="600" y1="74" x2="616" y2="98" stroke="#181818" stroke-width="1.2"/>
+<text x="600" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-style="italic" fill="#000">User</text>
+</g>
+<g class="actor" id="actor_cust">
+<circle cx="95" cy="640" r="11" fill="#F3F3F3" stroke="#181818" stroke-width="1.2"/>
+<line x1="95" y1="651" x2="95" y2="682" stroke="#181818" stroke-width="1.2"/>
+<line x1="75" y1="662" x2="115" y2="662" stroke="#181818" stroke-width="1.2"/>
+<line x1="95" y1="682" x2="79" y2="706" stroke="#181818" stroke-width="1.2"/>
+<line x1="95" y1="682" x2="111" y2="706" stroke="#181818" stroke-width="1.2"/>
+<text x="95" y="726" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Customer</text>
+</g>
+<g class="actor" id="actor_agent">
+<circle cx="1020" cy="520" r="11" fill="#F3F3F3" stroke="#181818" stroke-width="1.2"/>
+<line x1="1020" y1="531" x2="1020" y2="562" stroke="#181818" stroke-width="1.2"/>
+<line x1="1000" y1="542" x2="1040" y2="542" stroke="#181818" stroke-width="1.2"/>
+<line x1="1020" y1="562" x2="1004" y2="586" stroke="#181818" stroke-width="1.2"/>
+<line x1="1020" y1="562" x2="1036" y2="586" stroke="#181818" stroke-width="1.2"/>
+<text x="1020" y="606" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Flight Agent</text>
+</g>
+<g class="actor" id="actor_admin">
+<circle cx="1115" cy="1075" r="11" fill="#F3F3F3" stroke="#181818" stroke-width="1.2"/>
+<line x1="1115" y1="1086" x2="1115" y2="1117" stroke="#181818" stroke-width="1.2"/>
+<line x1="1095" y1="1097" x2="1135" y2="1097" stroke="#181818" stroke-width="1.2"/>
+<line x1="1115" y1="1117" x2="1099" y2="1141" stroke="#181818" stroke-width="1.2"/>
+<line x1="1115" y1="1117" x2="1131" y2="1141" stroke="#181818" stroke-width="1.2"/>
+<text x="1115" y="1161" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">System</text>
+<text x="1115" y="1178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#000">Administrator</text>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3OGM4NDUwYS0xMTM5LTRkZTUtOGM3MC04YTUyZGE3Y2ZjN2IAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO3oJWDivhMJxHU6M9w3J0sAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0OGZlMjY0My03MWU2LTQ2MmQtYWQxYy01NTJhOTgxNDI4MzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9wG9BpunDzn9KUiqEEdf0QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6sdJDDDEHYnFoqxMqqhAkbZaeZy4rSQDU8T1JBa7gC2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaH8yO3+rCxJispAhWMmOJq0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIABeXd6Mmjvty1wigtDNH6Z3fX65upClR3VHQ33TzhnkZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTelZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc4Yzg0NTBhLTExMzktNGRlNS04YzcwLThhNTJkYTdjZmM3Yi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJiZDVlM2EyLTZjMWYtNDA1Yy1hMmRlLTljMDgyZDc2ZjcwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDqx0kMMMQdicWirEyqqECRtlp5nLitJANTxPUkFruALaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgggeLW9V9JVMDUE+9kL1ul1edtEg9YXyUfQvUHdcWM3SOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwd2SJS9mFpPHrDvdcZ/Zcp3nL6mhFIBT95XiomvT7q10Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDoBtpUCjju8GwSAW9aUaV4IaOGY0x2DYRsRRTkAU5H6SMaEI50MyEAd2mteACkDW7D/5dji3pyxByRCerdch9k=</c2pa:manifest></metadata></svg>
