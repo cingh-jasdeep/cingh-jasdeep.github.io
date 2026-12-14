@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import siteJson from './data/site.json'
-import { formatDate, formatDuration, formatRange, strings, type Lang, type Strings } from './i18n'
+import { formatDate, formatDuration, formatRange, strings, type Lang } from './i18n'
 import { getProfile } from './profile'
 import type { Position, SiteConfig } from './types'
 
@@ -324,7 +324,7 @@ export default function App() {
         )}
       </main>
 
-      <Footer t={t} name={p.name} />
+      <Footer name={p.name} />
     </div>
   )
 }
@@ -402,7 +402,7 @@ function Text({ children, className }: { children: string; className?: string })
   )
 }
 
-function Footer({ t, name }: { t: Strings; name: string }) {
+function Footer({ name }: { name: string }) {
   return (
     <footer>
       © {new Date().getFullYear()} {name}
