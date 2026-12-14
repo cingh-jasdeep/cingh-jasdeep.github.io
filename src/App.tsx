@@ -83,6 +83,34 @@ export default function App() {
     document.documentElement.dataset.theme = theme
   }, [theme])
 
+  // On wider screens the top bar stays in view while scrolling: note when it has
+  // stuck, and keep anchor jumps clear of it whatever its height (it can wrap
+  // onto two lines). On phones the bar scrolls away and a back-to-top button
+  // shows once the reader is well down the page.
+  const barRef = useRef<HTMLElement>(null)
+  const [stuck, setStuck] = useState(false)
+  const [farDown, setFarDown] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => {
+      setStuck(window.scrollY > 4)
+      setFarDown(window.scrollY > window.innerHeight)
+    }
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  useEffect(() => {
+    const bar = barRef.current
+    if (!bar || typeof ResizeObserver === 'undefined') return
+    const ro = new ResizeObserver(() => {
+      document.documentElement.style.setProperty('--topbar-h', `${bar.offsetHeight}px`)
+    })
+    ro.observe(bar)
+    return () => ro.disconnect()
+  }, [])
+
   const toggleLang = () => {
     const next = lang === 'en' ? 'pa' : 'en'
     setLang(next)
@@ -108,7 +136,7 @@ export default function App() {
 
   return (
     <div className="page">
-      <nav className="topbar">
+      <nav ref={barRef} className={stuck ? 'topbar is-stuck' : 'topbar'}>
         <a href="#top" className="monogram" aria-label={t.home}>
           {monogram}
         </a>
@@ -132,6 +160,20 @@ export default function App() {
           </button>
         </div>
       </nav>
+
+      <button
+        type="button"
+        className={farDown ? 'to-top is-shown' : 'to-top'}
+        onClick={() => window.scrollTo({ top: 0 })}
+        aria-label={t.backToTop}
+        title={t.backToTop}
+        tabIndex={farDown ? 0 : -1}
+        aria-hidden={!farDown}
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+      </button>
 
       <header id="top" className="hero">
         <div className="avatar-ring">
