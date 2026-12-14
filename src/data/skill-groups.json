@@ -1,0 +1,13 @@
+[
+  { "group": "Languages", "items": ["Java", "Kotlin", "C++", "C", "Python", "TypeScript", "JavaScript", "Dart", "SQL", "PHP", "Perl", "HTML", "CSS", "Matlab"] },
+  { "group": "Mobile", "items": ["Android SDK", "Android Studio", "Android TV", "WearOS", "Flutter", "React Native", "Expo", "ExoPlayer (Media3)", "Geofencing", "jQuery Mobile"] },
+  { "group": "Web frontend", "items": ["Angular", "React", "Vue.js", "Nuxt", "Next.js", "GatsbyJS", "Tailwind CSS", "Bootstrap", "jQuery", "WordPress", "TinaCMS"] },
+  { "group": "Backend and APIs", "items": ["Node.js", "Flask", "gRPC", "RabbitMQ", "Haraka", "Nginx", "Caddy", "Algolia", "OneSignal", "Zeptomail", "SheetJS"] },
+  { "group": "Databases", "items": ["PostgreSQL", "MySQL", "SQLite", "Supabase", "Firebase Firestore", "DynamoDB"] },
+  { "group": "Cloud and DevOps", "items": ["Docker", "Docker Compose", "GitHub Actions", "AWS (Amplify, Lambda, SES)", "Firebase", "Cloudflare", "Sentry", "Linux server administration", "SSH", "Linux"] },
+  { "group": "Embedded", "items": ["Embedded Software", "Embedded C", "Arduino", "Microchip PIC", "FreeRTOS", "Qt", "Verilog", "CMake"] },
+  { "group": "Testing", "items": ["JUnit", "PIT mutation testing", "Selenium IDE", "Unit testing", "Continuous integration"] },
+  { "group": "Tools", "items": ["Git", "GitHub", "Jira", "Cursor", "Claude Code", "VS Code", "draw.io", "Eclipse", "Google Sheets", "SharePoint", "Microsoft Office"] },
+  { "group": "Practices", "items": ["Object-Oriented Programming", "Design patterns", "Data structures and algorithms", "Event-driven architecture", "UML and ER diagrams", "Debugging", "Code review", "Agile and Scrum", "Technical documentation"] },
+  { "group": "Other", "items": ["Digital Signage", "Live Video Streaming", "Video Editing", "Image Editing", "Simulations", "Teaching", "AI Training"] }
+]

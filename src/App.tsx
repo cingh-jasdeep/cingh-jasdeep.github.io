@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import siteJson from './data/site.json'
 import { formatDate, formatDuration, formatRange, strings, type Lang } from './i18n'
 import { getProfile } from './profile'
+import skillGroups from './data/skill-groups.json'
 import Lightbox from 'yet-another-react-lightbox'
 import Counter from 'yet-another-react-lightbox/plugins/counter'
 import Zoom from 'yet-another-react-lightbox/plugins/zoom'
@@ -300,11 +301,18 @@ export default function App() {
 
         {p.skills.length > 0 && (
           <Section id="skills" title={t.skills}>
-            <ul className="tags">
-              {p.skills.map((s) => (
-                <li key={s}>{s}</li>
+            <div className="skill-groups">
+              {skillGroups.map((g) => (
+                <div className="skill-group" key={g.group}>
+                  <h3>{g.group}</h3>
+                  <ul className="tags">
+                    {g.items.map((s) => (
+                      <li key={s}>{s}</li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </Section>
         )}
 

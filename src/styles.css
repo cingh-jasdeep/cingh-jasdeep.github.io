@@ -563,6 +563,30 @@ a.card:hover,
   list-style: none;
 }
 
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 22px 28px;
+}
+
+.skill-group h3 {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.skill-group .tags {
+  gap: 8px;
+}
+
+.skill-group .tags li {
+  padding: 5px 12px;
+  font-size: 14px;
+}
+
 .tags li {
   padding: 6px 14px;
   border-radius: 999px;
