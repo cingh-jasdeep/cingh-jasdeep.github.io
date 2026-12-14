@@ -192,7 +192,11 @@
       "start": "2022-05",
       "end": "2022-06",
       "url": "https://wahegurulive.com/",
-      "description": "- Constructed website and mobile app for a Sikh place of worship with custom design, featuring events and notifications for daily sermons\n- Utilized Technologies: Nuxtjs for front-end, TinaCMS for updating events, media library and daily sermons in a user-friendly admin panel, OneSignal for push notifications, Flutter for cross-platform mobile app and GitHub Actions for CI"
+      "description": "- Constructed website and mobile app for a Sikh place of worship with custom design, featuring events and notifications for daily sermons\n- Utilized Technologies: Nuxtjs for front-end, TinaCMS for updating events, media library and daily sermons in a user-friendly admin panel, OneSignal for push notifications, Flutter for cross-platform mobile app and GitHub Actions for CI",
+      "images": [
+        "projects/wahegurulive-1.jpg",
+        "projects/wahegurulive-2.jpg"
+      ]
     },
     {
       "title": "Orbismaps Android App",
