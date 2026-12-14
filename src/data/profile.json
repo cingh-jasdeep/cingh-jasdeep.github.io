@@ -115,6 +115,20 @@
   ],
   "projects": [
     {
+      "title": "Musafir Flight Reservation App",
+      "description": "- In a team of 4, contributed to a C++ flight reservation desktop app and led its design document, drafting the UML use case, activity, sequence, state, class and package diagrams\n- Built the GitHub Actions pipeline that compiles the app, runs its tests on Linux, Windows and macOS and packages an executable for each, and wrote the README with build, test and run steps\n- Utilized Technologies: C++17, Qt 6, SQLite, CMake, CTest, GitHub Actions, Claude Code, draw.io",
+      "url": "https://github.com/musafir-ensf-614/Musafir",
+      "start": "2026-09",
+      "end": "2026-12"
+    },
+    {
+      "title": "EcoCollect E-waste Pickup App",
+      "description": "- In a team of 6, built a volunteer-based e-waste disposal app with five event-driven services that talk only through RabbitMQ\n- Developed the Caddy gateway, the Request service and the Docker Compose deployment to an Oracle Cloud Linux VM, and wrote the root README and a step-by-step deployment runbook\n- Contributed to the Notification service, wrote and unit-tested backend API endpoints, and reviewed teammates' code\n- Utilized Technologies: Next.js, Node.js, PostgreSQL, RabbitMQ, Caddy, Docker Compose, Firebase Auth, Claude Code",
+      "url": "https://github.com/ecocollect-ensf-607-608/ecocollect",
+      "start": "2026-09",
+      "end": "2026-12"
+    },
+    {
       "title": "Gurbani Audio Player",
       "description": "- Drafted a community-focused full-stack audiobook MVP app during the last 3 weeks of summer break\n- Gained valuable hands-on experience developing an app end-to-end with an AI-based IDE/Agent like Cursor\n- Utilized Technologies: Expo/React Native and community libraries for the frontend, Cloudflare Pages/Worker/R2 based backend to facilitate OTA updates, media and metadata hosting, and Sentry for crash monitoring",
       "url": "https://gurbaniaudioplayer.opensikhapps.com/",
