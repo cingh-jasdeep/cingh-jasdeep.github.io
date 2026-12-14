@@ -154,7 +154,15 @@
       "title": "Parts, Quality and Dispatch Scanner Web App",
       "start": "2024-10",
       "url": "https://docs.google.com/presentation/d/1HIC2x_BUr4GNVKvCCyxqq8_XKxhFEBOKlxKODVoXLDc/edit",
-      "description": "- Constructed and deployed a web app across 8 production lines to record internal part serial numbers and quality stages for each unit, and also across 4 dispatch locations to record unit serial numbers and other dispatch details\n- Built dashboards in web app to display real-time production and dispatch information to 3 plant heads and 3 members in top management team\n- Devised a mechanism to send dispatch information at completion, and daily summary to specified recipients"
+      "description": "- Constructed and deployed a web app across 8 production lines to record internal part serial numbers and quality stages for each unit, and also across 4 dispatch locations to record unit serial numbers and other dispatch details\n- Built dashboards in web app to display real-time production and dispatch information to 3 plant heads and 3 members in top management team\n- Devised a mechanism to send dispatch information at completion, and daily summary to specified recipients",
+      "images": [
+        "projects/parts-scanner-1.png",
+        "projects/parts-scanner-2.png",
+        "projects/parts-scanner-3.png",
+        "projects/parts-scanner-4.png",
+        "projects/parts-scanner-5.png",
+        "projects/parts-scanner-6.png"
+      ]
     },
     {
       "title": "Offline Digital Signage Android App",
