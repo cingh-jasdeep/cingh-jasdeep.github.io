@@ -405,7 +405,7 @@ function Text({ children, className }: { children: string; className?: string })
 function Footer({ t, name }: { t: Strings; name: string }) {
   return (
     <footer>
-      © {new Date().getFullYear()} {name} · {t.footer}
+      © {new Date().getFullYear()} {name}
     </footer>
   )
 }
