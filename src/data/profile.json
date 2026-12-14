@@ -195,7 +195,9 @@
       "description": "- Constructed website and mobile app for a Sikh place of worship with custom design, featuring events and notifications for daily sermons\n- Utilized Technologies: Nuxtjs for front-end, TinaCMS for updating events, media library and daily sermons in a user-friendly admin panel, OneSignal for push notifications, Flutter for cross-platform mobile app and GitHub Actions for CI",
       "images": [
         "projects/wahegurulive-1.jpg",
-        "projects/wahegurulive-2.jpg"
+        "projects/wahegurulive-2.jpg",
+        "projects/wahegurulive-3.png",
+        "projects/wahegurulive-4.png"
       ]
     },
     {
