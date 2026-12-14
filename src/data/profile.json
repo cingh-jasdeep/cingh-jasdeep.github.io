@@ -205,7 +205,10 @@
       "start": "2019-12",
       "end": "2020-03",
       "url": "https://drillmaps.com/orbis",
-      "description": "- Designed an Android-based Geographic Information System GIS data collection app at a startup"
+      "description": "- Designed an Android-based Geographic Information System GIS data collection app at a startup",
+      "images": [
+        "projects/orbismaps-1.jpg"
+      ]
     },
     {
       "title": "Gurudwara Time Android App",
