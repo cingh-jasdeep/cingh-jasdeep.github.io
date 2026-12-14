@@ -169,7 +169,12 @@
       "start": "2022-09",
       "end": "2025-12",
       "url": "https://docs.google.com/document/d/1WSsusfJNSkGwBmMu9ZnpTkyj8YqwRxpRz0I16lb-cGk/edit",
-      "description": "- Created digital signage app for low-end Android screens, where media can be loaded using USB Flash drive or Flutter-based remote-control app"
+      "description": "- Created digital signage app for low-end Android screens, where media can be loaded using USB Flash drive or Flutter-based remote-control app",
+      "images": [
+        "projects/offline-signage-1.png",
+        "projects/offline-signage-2.png",
+        "projects/offline-signage-3.png"
+      ]
     },
     {
       "title": "Digital Signage Portfolio Website",
