@@ -121,9 +121,9 @@
       "start": "2026-09",
       "end": "2026-12",
       "images": [
-        "projects/musafir-cover.jpg?v=2",
+        "projects/musafir-cover.jpg?v=3",
         "projects/musafir-1.png",
-        "projects/musafir-2.svg"
+        "projects/musafir-2.svg?v=3"
       ]
     },
     {
